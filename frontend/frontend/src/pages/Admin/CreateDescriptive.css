@@ -1,0 +1,111 @@
+/* 
+ * VANTAGE DESCRIPTIVE AUTHORING - L9 SPECIFICATION
+ * Standard: Material 3 (M3) / Google Forms Spec
+ */
+
+@import url('https://fonts.googleapis.com');
+
+.descriptive-authoring-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+/* 1. MODULE HEADER */
+.module-header h1 {
+  font-family: 'Google Sans', sans-serif;
+  font-size: 2.25rem;
+  font-weight: 400;
+  color: #202124;
+  margin: 0 0 8px 0;
+}
+
+.module-header p {
+  color: #5f6368;
+  font-size: 1.1rem;
+}
+
+/* 2. AUTHORING SURFACE: The "Paper" Card */
+.authoring-surface {
+  background: #ffffff;
+  border: 1px solid #dadce0;
+  border-radius: 24px;
+  padding: 40px;
+  margin-top: 32px;
+  box-shadow: 0 1px 2px 0 rgba(60,64,67, .30);
+}
+
+.descriptive-form {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.input-group label {
+  display: block;
+  font-family: 'Google Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 12px;
+  color: #202124;
+}
+
+/* 3. INPUT REFINEMENT: Hardware-Accelerated Logic */
+.descriptive-form input {
+  max-width: 240px; /* Test ID doesn't need to be full width */
+  padding: 12px 16px;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+  font-size: 15px;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.descriptive-form textarea {
+  width: 100%;
+  min-height: 200px;
+  padding: 20px;
+  border: 1px solid #dadce0;
+  border-radius: 12px;
+  background-color: #ffffff;
+  font-family: 'Roboto Flex', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  resize: vertical;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.descriptive-form input:focus, 
+.descriptive-form textarea:focus {
+  border-color: #1a73e8;
+  background-color: #ffffff;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.15);
+}
+
+/* 4. ACTION FOOTER: The "Next" Step */
+.action-footer {
+  text-align: right;
+  margin-top: 12px;
+  border-top: 1px solid #f1f3f4;
+  padding-top: 24px;
+}
+
+.primary-fab {
+  background: #1a73e8;
+  color: #ffffff;
+  border: none;
+  padding: 14px 36px;
+  border-radius: 100px;
+  font-family: 'Google Sans', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.primary-fab:hover {
+  background: #1765cc;
+  box-shadow: 0 4px 12px rgba(26, 115, 232, 0.3);
+  transform: translateY(-2px);
+}

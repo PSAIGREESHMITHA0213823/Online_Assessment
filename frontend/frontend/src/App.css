@@ -1,0 +1,107 @@
+/* 
+ * VANTAGE GLOBAL DESIGN SYSTEM - L9 SPECIFICATION
+ * Standard: Material 3 (M3) Adaptive Canvas
+ * Engineering Lead: 20-Year Senior Manager Spec
+ */
+
+/* Unified High-Fidelity Variable Font Injection */
+@import url('https://fonts.googleapis.com');
+
+:root {
+  /* --- SEMANTIC DESIGN TOKENS (The "Director" Palette) --- */
+  --sys-bg: #f8f9fa;               /* Modern Google Canvas Grey */
+  --sys-surface: #ffffff;          /* Elevation Level 0 */
+  --sys-on-surface: #202124;       /* Slate 900 (High Contrast) */
+  --sys-on-surface-sub: #5f6368;   /* Slate 600 (Medium Contrast) */
+  --sys-primary: #1a73e8;          /* Google Core Blue */
+  --sys-outline: #dadce0;          /* Standard Enterprise Border */
+  --sys-tonal-blue: #e8f0fe;       /* Intent Layer */
+  
+  /* --- MOTION & PHYSICS (Google Standard) --- */
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-page: 300ms;
+
+  /* --- ELEVATION (L9 Shadow-Stacking) --- */
+  --shadow-l1: 0 1px 2px 0 rgba(60,64,67, .3), 0 1px 3px 1px rgba(60,64,67, .15);
+}
+
+/* 1. UNIVERSAL CANVAS RESET */
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--sys-bg);
+  color: var(--sys-on-surface);
+  /* Optical Sizing: Roboto Flex handles glyph thickness automatically */
+  font-family: 'Roboto Flex', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+/* 2. TYPOGRAPHY HIERARCHY */
+h1, h2, h3, h4 {
+  font-family: 'Google Sans', sans-serif;
+  font-weight: 400; /* Senior weights are lighter to imply sophistication */
+  letter-spacing: -0.01em;
+  margin-top: 0;
+}
+
+/* 3. GLOBAL INTERACTIVE ELEMENTS */
+button {
+  font-family: 'Google Sans', sans-serif;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s var(--ease-standard);
+  border-radius: 8px; /* M3 Medium Shape */
+}
+
+input, select, textarea {
+  font-family: 'Roboto Flex', sans-serif;
+  border: 1px solid var(--sys-outline);
+  border-radius: 8px;
+  background-color: var(--sys-surface);
+  transition: all 0.2s var(--ease-standard);
+}
+
+input:focus {
+  border-color: var(--sys-primary);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.1);
+}
+
+/* 4. PAGE TRANSITION PHYSICS */
+/* Automatically applies a fluid fade-up to any main route content */
+main, .page-container {
+  animation: routeEntrance var(--duration-page) var(--ease-standard);
+  will-change: opacity, transform;
+}
+
+@keyframes routeEntrance {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 5. ENTERPRISE SCROLLBAR (Google Workspace Style) */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #bdc1c6;
+  border-radius: 10px;
+  border: 2px solid var(--sys-bg);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--sys-on-surface-sub);
+}

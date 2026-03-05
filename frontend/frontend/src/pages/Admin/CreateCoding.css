@@ -1,0 +1,116 @@
+/* 
+ * VANTAGE CODING EDITOR - L9 SPECIFICATION
+ * Standard: Material 3 (M3) / Cloud Console Spec
+ */
+
+@import url('https://fonts.googleapis.com');
+
+.coding-editor-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+/* 1. MODULE HEADER */
+.module-header h1 {
+  font-family: 'Google Sans', sans-serif;
+  font-size: 2.25rem;
+  font-weight: 400;
+  color: #202124;
+  margin: 0 0 8px 0;
+}
+
+.module-header p {
+  color: #5f6368;
+  font-size: 1.1rem;
+}
+
+/* 2. EDITOR SURFACE: The "IDE" Card */
+.editor-surface {
+  background: #ffffff;
+  border: 1px solid #dadce0;
+  border-radius: 24px;
+  padding: 32px;
+  margin-top: 32px;
+  box-shadow: 0 1px 2px 0 rgba(60,64,67, .30);
+}
+
+.coding-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.input-group.full-width {
+  grid-column: span 2;
+}
+
+.input-group label {
+  display: block;
+  font-family: 'Google Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #202124;
+}
+
+/* 3. INPUT REFINEMENT: Hardware-Accelerated Focus */
+.coding-form input, 
+.coding-form select {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+  font-size: 15px;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* The Code Editor Area */
+.code-textarea {
+  width: 100%;
+  min-height: 250px;
+  padding: 20px;
+  border: 1px solid #dadce0;
+  border-radius: 12px;
+  background-color: #1e1e1e; /* VS Code / Dark Mode Surface */
+  color: #d4d4d4;
+  font-family: 'Roboto Mono', monospace; /* L9 Dev Standard */
+  font-size: 14px;
+  line-height: 1.6;
+  resize: vertical;
+}
+
+.coding-form input:focus, 
+.coding-form select:focus,
+.code-textarea:focus {
+  border-color: #1a73e8;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.15);
+}
+
+/* 4. ACTION FOOTER */
+.action-footer {
+  grid-column: span 2;
+  text-align: right;
+  margin-top: 24px;
+}
+
+.primary-fab {
+  background: #1a73e8;
+  color: #ffffff;
+  border: none;
+  padding: 14px 36px;
+  border-radius: 100px;
+  font-family: 'Google Sans', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.primary-fab:hover {
+  background: #1765cc;
+  box-shadow: 0 4px 12px rgba(26, 115, 232, 0.3);
+  transform: translateY(-2px);
+}

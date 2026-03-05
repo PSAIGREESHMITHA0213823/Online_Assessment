@@ -1,0 +1,102 @@
+/* 
+ * VANTAGE MODULE GENERATOR - L9 SPECIFICATION
+ * Standard: Material 3 (M3) / Enterprise Canvas
+ */
+
+@import url('https://fonts.googleapis.com');
+
+.module-generator-wrapper {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 64px 24px;
+}
+
+/* 1. MODULE HEADER: The "Director" Hierarchy */
+.module-header h1 {
+  font-family: 'Google Sans', sans-serif;
+  font-size: 2.25rem;
+  font-weight: 400;
+  color: #202124;
+  margin: 0 0 8px 0;
+}
+
+.module-header p {
+  color: #5f6368;
+  font-size: 1.1rem;
+}
+
+/* 2. GENERATOR SURFACE: Tonal Elevation */
+.generator-surface {
+  background: #ffffff;
+  border: 1px solid #dadce0;
+  border-radius: 28px; /* M3 Large Corner Radius */
+  padding: 40px;
+  margin-top: 40px;
+  box-shadow: 0 1px 2px 0 rgba(60,64,67, .30);
+  transition: box-shadow 0.3s ease;
+}
+
+.generator-surface:hover {
+  box-shadow: 0 4px 8px 3px rgba(60,64,67, .15);
+}
+
+.generator-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.input-group label {
+  display: block;
+  font-family: 'Google Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: #202124;
+}
+
+/* 3. INPUT REFINEMENT: Hardware-Accelerated Focus */
+.generator-form input,
+.generator-form select {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #dadce0;
+  border-radius: 12px;
+  background-color: #f8f9fa;
+  font-size: 16px;
+  color: #202124;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.generator-form input:focus,
+.generator-form select:focus {
+  background-color: #ffffff;
+  border-color: #1a73e8;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.15);
+}
+
+/* 4. ACTION FOOTER: The "Next" Step */
+.action-footer {
+  margin-top: 24px;
+  text-align: right;
+}
+
+.primary-fab {
+  background: #1a73e8;
+  color: #ffffff;
+  border: none;
+  padding: 14px 40px;
+  border-radius: 100px; /* M3 Pill Shape */
+  font-family: 'Google Sans', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.primary-fab:hover {
+  background: #1765cc;
+  box-shadow: 0 4px 12px rgba(26, 115, 232, 0.3);
+  transform: translateY(-2px);
+}

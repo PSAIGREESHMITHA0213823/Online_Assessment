@@ -1,0 +1,126 @@
+/* 
+ * VANTAGE NAVIGATION SYSTEM - L9 SPECIFICATION
+ * Standard: Google Material 3 (M3) / Workspace Canvas
+ */
+
+@import url('https://fonts.googleapis.com');
+
+.vantage-navbar {
+  height: 64px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(20px); /* L9 Sophisticated Glass Effect */
+  border-bottom: 1px solid #dadce0;
+  position: sticky;
+  top: 0;
+  z-index: 1100;
+  display: flex;
+  align-items: center;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 1. BRANDING: Google-tier Authority */
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Google Sans', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  color: #202124;
+  cursor: pointer;
+}
+
+/* .brand-logo {
+  width: 32px;
+  height: 32px;
+  background: #105abb79;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px; /* Squircle radius */
+  /* font-weight: 700;
+  font-size: 18px;
+} */ */
+
+/* 2. NAVIGATION ACTIONS */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #5f6368;
+  font-family: 'Google Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.nav-link:hover {
+  background-color: #f1f3f4;
+  color: #202124;
+}
+
+.nav-link.active {
+  color: #1a73e8;
+}
+
+/* 3. PRIMARY & SECONDARY BUTTONS */
+.nav-btn-primary {
+  background: #1a73e8;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 24px;
+  border-radius: 20px; /* Pill-shape M3 standard */
+  font-family: 'Google Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  transition: box-shadow 0.2s;
+}
+
+.nav-btn-primary:hover {
+  background-color: #1765cc;
+  box-shadow: 0 1px 3px 0 rgba(60,64,67,.3), 0 4px 8px 3px rgba(60,64,67,.15);
+}
+
+.nav-btn-secondary {
+  background: transparent;
+  border: 1px solid #dadce0;
+  color: #5f6368;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-family: 'Google Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.nav-btn-secondary:hover {
+  background-color: #f8f9fa;
+  border-color: #bdc1c6;
+  color: #202124;
+}
+
+/* 4. USER CONTROL HUB */
+.user-control {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+

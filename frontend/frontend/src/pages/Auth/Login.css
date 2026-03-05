@@ -1,0 +1,127 @@
+/* 
+ * EdVerse Identity System - L9 Principal Spec
+ * Standard: Google Sign-In / Material 3
+ */
+
+@import url('https://fonts.googleapis.com');
+
+:root {
+  --sys-blue: #1a73e8;
+  --sys-on-surface: #202124;
+  --sys-on-surface-sub: #5f6368;
+  --sys-outline: #dadce0;
+  --sys-bg: #ffffff;
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.auth-page-wrapper {
+  background-color: var(--sys-bg);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+/* 1. THE AUTH CARD: Google "Canvas" Style */
+.auth-card {
+  width: 100%;
+  max-width: 450px;
+  padding: 48px 40px 36px;
+  border: 1px solid var(--sys-outline);
+  border-radius: 8px; /* Classic Google Card Radius */
+  text-align: center;
+}
+
+.auth-header h1 {
+  font-family: 'Google Sans', sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: var(--sys-on-surface);
+  margin: 0 0 8px 0;
+}
+
+.auth-header p {
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  color: var(--sys-on-surface);
+  margin-bottom: 40px;
+}
+
+/* 2. INPUT SYSTEM: Floating Logic */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 13px 15px;
+  font-size: 16px;
+  border: 1px solid var(--sys-outline);
+  border-radius: 4px;
+  font-family: 'Roboto', sans-serif;
+  transition: border-color 0.2s var(--ease-standard);
+}
+
+.input-group input:focus {
+  border-color: var(--sys-blue);
+  outline: 1px solid var(--sys-blue);
+}
+
+/* 3. FOOTER ACTIONS: Dual-button Hierarchy */
+.auth-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.text-button {
+  background: transparent;
+  border: none;
+  color: var(--sys-blue);
+  font-weight: 500;
+  font-family: 'Google Sans', sans-serif;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.text-button:hover {
+  background-color: #f8f9fa;
+}
+
+.primary-btn {
+  background-color: var(--sys-blue);
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 4px;
+  font-weight: 500;
+  font-family: 'Google Sans', sans-serif;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.primary-btn:hover {
+  background-color: #1765cc;
+  box-shadow: 0 1px 2px 0 rgba(60,64,67, .30), 0 1px 3px 1px rgba(60,64,67, .15);
+}
+
+.primary-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Responsive Scaling */
+@media (max-width: 480px) {
+  .auth-card { border: none; padding: 20px; }
+}
